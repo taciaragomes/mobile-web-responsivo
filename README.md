@@ -37,4 +37,9 @@ Interface com fundo em tom lavanda, tipografia Epilogue e destaque para os servi
 
 **Taciara Gomes**
 
+## 🌐 Acesso ao projeto
+
+[Visualizar projeto Mobile & Web](https://taciaragomes.github.io/mobile-web-responsivo/)
+
+
 [GitHub](https://github.com/taciaragomes)
